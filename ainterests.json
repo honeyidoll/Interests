@@ -1,0 +1,24 @@
+{
+  "interests": [
+    {
+      "title": "Laufey",
+      "description": "Modern jazz‑pop softness, dreamy vocals, and the romantic nostalgia that shapes my creative mood.",
+      "link": "https://www.laufeymusic.com/"
+    },
+    {
+      "title": "Epic: The Musical Saga",
+      "description": "A mythic retelling of The Odyssey through cinematic pop storytelling — lore, emotion, and heroism.",
+      "link": "https://www.epicthemusical.com/"
+    },
+    {
+      "title": "Taylor Swift",
+      "description": "Narrative songwriting, emotional world‑building, and the art of turning life into eras and myth.",
+      "link": "https://www.taylorswift.com/"
+    },
+    {
+      "title": "Art",
+      "description": "Visual language, color theory, composition, and the emotional architecture behind aesthetic choices.",
+      "link": "https://www.moma.org/"
+    }
+  ]
+}
